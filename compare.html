@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сравнение застройщиков | Навигатор риелтора</title>
+<meta name="description" content="Сравните до четырёх застройщиков Ульяновска по цене, срокам, ипотеке, рассрочке и другим параметрам в одной таблице.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg py-2">
+    <div class="container">
+      <a class="brand navbar-brand" href="index.html">
+        <span class="brand-mark"><svg width="20" height="20" viewBox="0 0 64 64" fill="none"><path d="M32 14 L44 32 L32 50 L20 32 Z" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="4" fill="#F0A93C"/></svg></span>
+        <span>Навигатор риелтора<small>Застройщики Ульяновска</small></span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav nav-links mx-auto my-2 my-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="compare.html">Сравнение</a></li>
+          <li class="nav-item"><a class="nav-link" href="selector.html">Подбор</a></li>
+          <li class="nav-item"><a class="nav-link" href="resources.html">Материалы</a></li>
+        </ul>
+        <form class="nav-search js-nav-search-form d-none d-lg-flex" role="search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" placeholder="Поиск застройщика или ЖК…" aria-label="Поиск">
+        </form>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="section-tight bg-navy">
+    <div class="container">
+      <span class="eyebrow">Сравнение</span>
+      <h1 class="mt-2 mb-2" style="font-size:clamp(1.7rem,3vw,2.4rem)">Сравнение застройщиков</h1>
+      <p class="text-muted-soft mb-0" style="max-width:60ch">Выберите до четырёх застройщиков — таблица обновится автоматически. Выбор сохраняется в браузере, чтобы вернуться к нему позже.</p>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="mb-4">
+      <label class="small fw-bold text-uppercase text-muted-soft mb-2 d-block">Выберите застройщиков для сравнения (максимум 4)</label>
+      <div class="d-flex flex-wrap gap-2" id="comparePicker"></div>
+    </div>
+    <div class="d-flex justify-content-end mb-3">
+      <button class="btn btn-ghost btn-sm-pill" id="clearCompare">Очистить выбор</button>
+    </div>
+    <div id="compareTableWrap"></div>
+
+    <div class="notice-box mt-4">
+      Показатели «Нет данных» означают, что застройщик не публикует эту информацию в открытом доступе на момент сбора данных — уточняйте актуальные условия непосредственно в отделе продаж.
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container section-tight">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="brand navbar-brand mb-3 d-inline-flex" href="index.html">
+          <span class="brand-mark"><svg width="20" height="20" viewBox="0 0 64 64" fill="none"><path d="M32 14 L44 32 L32 50 L20 32 Z" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="4" fill="#F0A93C"/></svg></span>
+          <span style="color:#fff">Навигатор риелтора</span>
+        </a>
+        <p class="small">Информационно-аналитический справочник крупнейших застройщиков Ульяновска для риелторов.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Разделы</h6>
+        <ul class="list-unstyled small mt-3">
+          <li class="mb-2"><a href="catalog.html">Каталог</a></li>
+          <li class="mb-2"><a href="compare.html">Сравнение</a></li>
+          <li class="mb-2"><a href="selector.html">Подбор</a></li>
+          <li class="mb-2"><a href="resources.html">Материалы</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h6>Застройщики</h6>
+        <ul class="list-unstyled small mt-3">
+          <li class="mb-2"><a href="developer-zhelezno.html">Железно</a></li>
+          <li class="mb-2"><a href="developer-premiera.html">Премьера</a></li>
+          <li class="mb-2"><a href="developer-novaya-zhizn.html">Новая Жизнь</a></li>
+          <li class="mb-2"><a href="developer-dars.html">DARS Development</a></li>
+          <li class="mb-2"><a href="developer-magma.html">Магма Симбирск</a></li>
+          <li class="mb-2"><a href="developer-mngroup.html">MN GROUP</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6>Источники</h6>
+        <p class="small mt-3">Официальные сайты застройщиков, ЕРЗ.РФ, наш.дом.рф, ЦИАН, 2ГИС.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom py-3">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>© <span class="js-year"></span> Навигатор риелтора. Учебный проект.</span>
+      <span>Информация носит справочный характер и не является офертой.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+<script src="js/compare.js"></script>
+</body>
+</html>
