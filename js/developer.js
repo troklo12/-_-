@@ -24,6 +24,12 @@
 
     /* ---------- Hero ---------- */
     $("#devHero").innerHTML = `
+      ${dev.coverImage ? `
+      <div class="profile-hero-photo mb-4">
+        <img src="${dev.coverImage}" alt="${dev.name} — фото жилого комплекса" loading="lazy"
+             onerror="this.closest('.profile-hero-photo').classList.add('d-none')">
+        ${dev.photoCredit ? `<a href="${dev.photoCredit.url}" target="_blank" rel="noopener" class="profile-photo-credit">${dev.photoCredit.label} ↗</a>` : ""}
+      </div>` : ""}
       <div class="d-flex flex-wrap align-items-center gap-4">
         <div class="profile-logo">${dev.logo}</div>
         <div class="flex-grow-1">

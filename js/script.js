@@ -105,8 +105,14 @@
          data-dev-district="${dev.districts.join("|")}" data-dev-founded="${dev.founded || 0}"
          data-dev-priceMin="${dev.priceMin || 0}">
       <div class="card-surface dev-card reveal">
-        <div class="dev-top">
-          <div class="dev-logo">${dev.logo}</div>
+        ${dev.coverImage ? `
+        <div class="dev-card-photo">
+          <img src="${dev.coverImage}" alt="${dev.name} — фото жилого комплекса" loading="lazy"
+               onerror="this.closest('.dev-card-photo').classList.add('d-none')">
+          <span class="dev-logo dev-logo-onphoto">${dev.logo}</span>
+        </div>` : ""}
+        <div class="dev-top" ${dev.coverImage ? 'style="margin-top:0"' : ""}>
+          ${dev.coverImage ? "" : `<div class="dev-logo">${dev.logo}</div>`}
           <div class="flex-grow-1">
             <h3><a href="developer-${dev.id}.html" class="text-reset">${dev.name}</a></h3>
             <span class="dev-class-tag">${dev.class}</span>
